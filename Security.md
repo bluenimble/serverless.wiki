@@ -11,15 +11,17 @@ Edit [Http Plugin Descriptor](https://github.com/bluenimble/serverless/blob/mast
     }
 
 Set the https port number (default to 8443), the keystore JKS file (relative to the plugin home directory) and the keystore/key password. The http plugin supports only the JKS store type, there is plans to support PKCS12 in the near future.
+
 If you have installed custom plugins from BlueNimble store or from the community, please make sure to visit their documentation and guideline to secure server comunication.
 
-## Securing Management API
+## Securing the Management API
 When you install BlueNimble for the first time, either through sources or binaries, the management api is not secured to allow you to download the playground keys. 
 
 The Management API and the install web page is just an api like any other custom api you careate for your needs. To secure it, edit the 3 services (endpoints) below and remove security->enable or set to false.
 
-- [Describe Instance](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/instance/Describe.json)
-- [Download Space Keys](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/spaces/DownloadKeys.json)
+- [Describe Instance Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/instance/Describe.json)
+- [Download Space Keys Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/spaces/DownloadKeys.json)
+- [Get Resource Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/static/GetResource.json)
  
   
 
