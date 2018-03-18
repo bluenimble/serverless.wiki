@@ -1,7 +1,15 @@
 ## Server Security
+
+### Root Keys
+There is only **one** per node (server) and it gets generated when the node starts for the first time. Once you install the server, __download these keys before securing the Management API__.
+
+Use wget or curl to download the keys from **http://server-ip:8080/sys/mgm/instance/keys**
+
+Using the CLI, load these keys as you do for any other keys: **load keys PathToRootKeys.keys** 
+
+### Configure Plugins for SSL 
 BlueNimble Server (Api Gateway or Node Runtime) is accessible through network protocols exposed by the installed plugins. By default, there is only the [inbound-http](https://github.com/bluenimble/serverless/tree/master/plugins/bluenimble-plugin-inbound.http.jetty) plugin providing access to the server through the http protocol.
 
-## Configuring SSL
 Edit [Http Plugin Descriptor](https://github.com/bluenimble/serverless/blob/master/plugins/bluenimble-plugin-inbound.http.jetty/src/main/resources/plugin.json)
 
     "ssl": {
@@ -14,7 +22,7 @@ Set the https port number (default to 8443), the keystore file (absolute or rela
 
 If you have installed custom plugins from BlueNimble Marketplace or from the community, make sure to visit specific documentation and read their guidelines to secure server communication.
 
-## Securing the Management API
+## Management API Security
 When you install BlueNimble for the first time, either through sources or binaries, the management api isn't secure to allow you to download the playground keys and eventually the root keys. 
 
 The Management API and the install web page is just an api like any other custom api you create for your needs. To secure it, edit the 4 services (endpoints) below and remove **security->enabled** or set to **false** since it's default to true.
@@ -28,19 +36,10 @@ The Management API and the install web page is just an api like any other custom
 In a BlueNimble node, you can create as many spaces as needed. A space is an environment where you can define specific features to use by the APIs will running in such as databases, indexers, storage,... 
 Developers and DevOps engineers use key pairs issued by an **admin keys owner** to can access a space to add features or push APIs to run either by using the CLI or the Management REST API. 
 
-There is 3 types of keys:
+There is two types of keys:
  
-- Root Keys or Node Keys
 - Administrator Keys
 - Developer and DevOps Keys
-
-### Root Keys or Node Keys
-
-There is only **one** per node (server). Once you install the server, download these keys before securing the Management API.
-
-Use wget or curl to download the keys from **http://server-ip:8080/sys/mgm/instance/keys**
-
-Using the CLI, load these keys as you do for any other keys: **load keys PathToRootKeys.keys** 
 
 ### Administrator Keys
 
