@@ -42,7 +42,7 @@ Use wget or curl to download the keys from **http://server-ip:8080/sys/mgm/insta
 
 Using the CLI, load these keys as you do for any other keys: **load keys PathToRootKeys.keys** 
 
-### Admin Keys
+### Administrator Keys
 
 Administrator keys are attached to a space. First you create a space using the CLI
     
