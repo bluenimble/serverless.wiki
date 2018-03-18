@@ -10,7 +10,7 @@ Edit [Http Plugin Descriptor](https://github.com/bluenimble/serverless/blob/mast
         "password": "[ vars.plugins.https.password | '' ]"
     }
 
-Set the https port number (default to 8443), the keystore JKS file (relative to the plugin home directory) and the keystore/key password. The http plugin supports only the JKS store type, there is plans to support PKCS12 in the near future.
+Set the https port number (default to 8443), the keystore file (absolute or relative to server install home directory) and the keystore/key password. The http plugin supports most known keystore types such as PKCS132 and JKS.
 
 If you have installed custom plugins from BlueNimble Marketplace or from the community, please make sure to visit specific documentation and read their guidelines to secure server communication.
 
@@ -22,6 +22,3 @@ The Management API and the install web page is just an api like any other custom
 - [Describe Instance Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/instance/Describe.json)
 - [Download Space Keys Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/spaces/DownloadKeys.json)
 - [Get Resource Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/static/GetResource.json)
- 
-  
-
