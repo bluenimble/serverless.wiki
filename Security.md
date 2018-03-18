@@ -12,7 +12,7 @@ Edit [Http Plugin Descriptor](https://github.com/bluenimble/serverless/blob/mast
 
 Set the https port number (default to 8443), the keystore JKS file (relative to the plugin home directory) and the keystore/key password. The http plugin supports only the JKS store type, there is plans to support PKCS12 in the near future.
 
-If you have installed custom plugins from BlueNimble store or from the community, please make sure to visit their documentation and guideline to secure server comunication.
+If you have installed custom plugins from BlueNimble Marketplace or from the community, please make sure to visit specific documentation and read their guidelines to secure server communication.
 
 ## Securing the Management API
 When you install BlueNimble for the first time, either through sources or binaries, the management api is not secured to allow you to download the playground keys. 
