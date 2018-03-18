@@ -17,8 +17,35 @@ If you have installed custom plugins from BlueNimble Marketplace or from the com
 ## Securing the Management API
 When you install BlueNimble for the first time, either through sources or binaries, the management api isn't secure to allow you to download the playground keys and eventually the root keys. 
 
-The Management API and the install web page is just an api like any other custom api you create for your needs. To secure it, edit the 3 services (endpoints) below and remove **security->enabled** or set to **false** since it's default to true.
+The Management API and the install web page is just an api like any other custom api you create for your needs. To secure it, edit the 4 services (endpoints) below and remove **security->enabled** or set to **false** since it's default to true.
 
 - [Describe Instance Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/instance/Describe.json)
+- [Download Root Keys Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/instance/DownloadRootKeys.json)
 - [Download Space Keys Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/spaces/DownloadKeys.json)
 - [Get Resource Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/static/GetResource.json)
+
+## Space Security
+In a BlueNimble node, you can create as many spaces as needed. A space is an environment where you can define specific features to use by the APIs will running in such as databases, indexers, storage,... 
+Developers and DevOps engineers use key pairs issued by an **admin keys owner** to can access a space to add features or push APIs to run either by using the CLI or the Management REST API. 
+
+There is 3 types of keys:
+ 
+- Root Keys or Node Keys
+- Administrator Keys
+- Developer and DevOps Keys
+
+### Root Keys or Node Keys
+
+There one per node (server). Once you install the server, download these keys before securing the Management API.
+Using wget or curl, download the keys from http://server-ip:8080/sys/mgm/instance/keys
+Using the CLI, load these keys as you do for any other keys: **load keys PathToRootKeys.keys** 
+
+### Admin Keys
+
+Administrator keys are attached to a space. First you create a space using the CLI
+    
+    ctx instance 
+    create space **develepment** 
+
+### Developer and DevOps Keys
+ 
