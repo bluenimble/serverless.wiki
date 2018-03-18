@@ -37,7 +37,8 @@ There is 3 types of keys:
 ### Root Keys or Node Keys
 
 There one per node (server). Once you install the server, download these keys before securing the Management API.
-Using wget or curl, download the keys from http://server-ip:8080/sys/mgm/instance/keys
+Using wget or curl, download the keys from **http://server-ip:8080/sys/mgm/instance/keys**
+
 Using the CLI, load these keys as you do for any other keys: **load keys PathToRootKeys.keys** 
 
 ### Admin Keys
