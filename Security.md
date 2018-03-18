@@ -3,12 +3,13 @@ BlueNimble Server (Api Gateway or Node Runtime) is accessible through network pr
 
 ## Configuring SSL
 Edit [Http Plugin Descriptor](https://github.com/bluenimble/serverless/blob/master/plugins/bluenimble-plugin-inbound.http.jetty/src/main/resources/plugin.json)
-    ````json
+
+    ```json
     "ssl": {
       "port": "[ vars.plugins.https.port | '8443' ]",
         "keystore": "[ vars.plugins.https.keystore | '' ]",
         "password": "[ vars.plugins.https.password | '' ]"
     }
-    ````
+    ```
 
 
