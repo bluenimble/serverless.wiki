@@ -17,7 +17,7 @@ If you have installed custom plugins from BlueNimble Marketplace or from the com
 ## Securing the Management API
 When you install BlueNimble for the first time, either through sources or binaries, the management api is not secured to allow you to download the playground keys. 
 
-The Management API and the install web page is just an api like any other custom api you careate for your needs. To secure it, edit the 3 services (endpoints) below and remove security->enable or set to false.
+The Management API and the install web page is just an api like any other custom api you careate for your needs. To secure it, edit the 3 services (endpoints) below and remove **security->enabled** or set to **false** since it's default to true.
 
 - [Describe Instance Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/instance/Describe.json)
 - [Download Space Keys Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/spaces/DownloadKeys.json)
