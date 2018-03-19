@@ -29,7 +29,7 @@ The Management API and the install web page is just an api like any other custom
 
 - [Describe Instance Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/instance/Describe.json)
 - [Download Root Keys Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/instance/DownloadRootKeys.json)
-- [Download Space Keys Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/spaces/DownloadKeys.json)
+- [Download Space Keys Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/keys/Get.json)
 - [Get Resource Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/static/GetResource.json)
 
 ## Space Security
