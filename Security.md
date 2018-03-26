@@ -8,7 +8,9 @@ Using the icli, type in
 
     wget -u http://server-ip:8080/sys/mgm/instance/keys -v root && load keys root
 
-This command will download the root keys and load into the icli. 
+This command will download the root keys and load into the icli. Root keys are required to create, drop spaces and create ADMIN security keys.
+
+[Learn more about Managing Spaces](https://www.google.com)
 
 ### Configure Plugins for SSL 
 BlueNimble Server (Api Gateway or Node Runtime) is accessible through network protocols exposed by the installed plugins. By default, there is only the [inbound-http](https://github.com/bluenimble/serverless/tree/master/plugins/bluenimble-plugin-inbound.http.jetty) plugin providing access to the server through the http protocol.
