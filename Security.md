@@ -1,11 +1,14 @@
 ## Server Security
 
 ### Root Keys
-There is only **one** per node (server) and it gets generated when the node starts for the first time. Once you install the server, __download these keys before securing the Management API__.
+There is only **one** per node (server) and it gets generated when the node starts for the first time. Once you install the server. 
+> __download these keys before securing the Management API__.
 
-Use wget or curl to download the keys from **http://server-ip:8080/sys/mgm/instance/keys**
+Using the icli, type in
 
-Using the CLI, load these keys as you do for any other keys: **load keys PathToRootKeys.keys** 
+    wget -u http://server-ip:8080/sys/mgm/instance/keys -v root && load keys root
+
+This command will download the root keys and load into the icli. 
 
 ### Configure Plugins for SSL 
 BlueNimble Server (Api Gateway or Node Runtime) is accessible through network protocols exposed by the installed plugins. By default, there is only the [inbound-http](https://github.com/bluenimble/serverless/tree/master/plugins/bluenimble-plugin-inbound.http.jetty) plugin providing access to the server through the http protocol.
