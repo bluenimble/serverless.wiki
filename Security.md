@@ -30,6 +30,8 @@ When you install BlueNimble for the first time, either through sources or binari
 
 The Management API and the install web page is just an api like any other custom api you create for your needs. To secure it, edit the 4 services (endpoints) below and remove **security->enabled** or set to **false** since it's default to true.
 
+> __These services are located under [BlueNimble Install Home]/spaces/sys/bluenimble-apis-mgm-X-Y-Z/resources/services__.
+
 - [Describe Instance Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/instance/Describe.json)
 - [Download Root Keys Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/instance/DownloadRootKeys.json)
 - [Download Space Keys Service](https://github.com/bluenimble/serverless/blob/master/apis/bluenimble-apis-mgm/src/main/resources/resources/services/keys/Get.json)
