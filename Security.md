@@ -41,7 +41,7 @@ The Management API and the install web page is just an api like any other custom
 
 ## Space Security
 In a BlueNimble node, you can create as many spaces as needed. A space is an environment where you can define specific features to use by the APIs will running in such as databases, indexers, storage,... 
-Developers and DevOps engineers use key pairs issued by an **admin keys owner** to can access a space to add features or push APIs to run either by using the CLI or the Management REST API. 
+Developers and DevOps engineers use security key issued by an **admin keys owner** to can access a space either by using the CLI or the Management REST API. 
 
 There is two types of keys:
  
@@ -50,10 +50,10 @@ There is two types of keys:
 
 ### Administrator Keys
 
-Administrator keys are attached to a space. First you create a space using the CLI
+This type of keys are attached to a space. It allows the user to manage a space and create developer security keys. 
     
     ctx instance 
-    create space **develepment** 
+    create space dev 
 
 ### Developer and DevOps Keys
  
