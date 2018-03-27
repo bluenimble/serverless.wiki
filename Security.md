@@ -50,7 +50,7 @@ There is two types of keys:
 
 ### Administrator Keys
 
-This type of keys are attached to a space and have access to Administrative endpoints. Only an Admin keys owner can manage a space and create developer security keys. 
+This type of keys is attached to only one space and have access to Administrative endpoints. Only an Admin keys owner can manage a space and create developer security keys. 
 
 In order to create Administrator keys, make sure you load the **root keys** and they are selected to be used. If you didn't load the root keys yet, do so by following the step in [Install Root Keys](#root-keys).
 
@@ -60,13 +60,30 @@ Create an admin keys in a specific space by issuing the commands below.
 
     **use keys** root
 
-- Define a **json object (oKeys)** to hold our **keys info** such as the role and the expiryDate
+- Define a **json object (AdminKeys)** to hold our **keys info** such as the role and the expiryDate
 
-    **json create oKeys** { space: playground, role: admin, expiryDate: '2018-12-31' } 
+    **json create AdminKeys** { space: playground, role: admin, expiryDate: '2018-12-31' } 
 
 - Create the admin keys
 
-    **create keys** oKeys
+    ctx keys && **create keys** AdminKeys
 
 ### Developer and DevOps Keys
- 
+This type of keys is attached to only one space and have access to developer endpoints. 
+
+In order to create Developer keys, make sure you are using an **admin keys** (Only admin keys owners can create developer keys). 
+
+Create a developer keys in a specific space by issuing the commands below.
+
+- First, some **admin** keys
+
+    **use keys** AdminKeys
+
+- Define a **json object (DevKeys)** to hold our **keys info** such as the role and the expiryDate
+
+    **json create DevKeys** { space: playground, role: developer, expiryDate: '2018-12-31' } 
+
+- Create the developer keys
+
+    ctx keys && **create keys** DevKeys
+
