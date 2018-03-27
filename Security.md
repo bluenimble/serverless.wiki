@@ -54,15 +54,15 @@ This type of keys are attached to a space and have access to Administrative endp
 In order to create Administrator keys, make sure you load the **root keys** and they are selected to be used. If you didn't load the root keys yet, do so by following the step in [Install Root Keys](#root-keys).
 Create an admin keys in a specific space by issuing the commands below.
 
-    - use root keys
+- First, use **root** keys
 
     use keys root
 
-    - create a json object defining our keys info such as the role and the expiryDate
+- Define a **json object (oKeys)** to hold our **keys info** such as the role and the expiryDate
 
-    json create **oKeys** { space: playground, role: admin, expiryDate: '2018-12-31' } 
+    json create oKeys { space: playground, role: admin, expiryDate: '2018-12-31' } 
 
-    - create the admin keys
+- Create the admin keys
 
     create keys oKeys
 
