@@ -52,12 +52,18 @@ There is two types of keys:
 
 This type of keys are attached to a space and have access to Administrative endpoints. Only an Admin keys owner can manage a space and create developer security keys. 
 In order to create Administrator keys, make sure you load the **root keys** and they are selected to be used. If you didn't load the root keys yet, do so by following the step in [Install Root Keys](#root-keys).
+Create an admin keys in a specific space by issuing the commands below.
 
-    # use root keys
+    - use root keys
+
     use keys root
-    # create a json object defining our keys info such as the role and the expiryDate
+
+    - create a json object defining our keys info such as the role and the expiryDate
+
     json create **oKeys** { space: playground, role: admin, expiryDate: '2018-12-31' } 
-    # create the admin keys
+
+    - create the admin keys
+
     create keys oKeys
 
 ### Developer and DevOps Keys
