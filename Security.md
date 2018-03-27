@@ -60,7 +60,7 @@ Create an admin keys in a specific space by issuing the commands below.
 
     **use keys** root
 
-- Define a **json object (AdminKeys)** to hold our **keys info** such as the role and the expiryDate
+- Define a **json variable (AdminKeys)** to hold our **keys info** such as the role and the expiryDate
 
     **json create AdminKeys** { space: playground, role: admin, expiryDate: '2018-12-31' } 
 
@@ -79,7 +79,7 @@ Create a developer keys in a specific space by issuing the commands below.
 
     **use keys** AdminKeys
 
-- Define a **json object (DevKeys)** to hold our **keys info** such as the role and the expiryDate
+- Define a **json variable (DevKeys)** to hold our **keys info** such as the role and the expiryDate
 
     **json create DevKeys** { space: playground, role: developer, expiryDate: '2018-12-31' } 
 
