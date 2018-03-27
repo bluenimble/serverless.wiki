@@ -56,7 +56,7 @@ In order to create Administrator keys, make sure you load the **root keys** and 
 
 Create an admin keys in a specific space by issuing the commands below.
 
-- First, use **root** keys
+- First, use the **root** keys
 
     **use keys** root
 
@@ -75,7 +75,7 @@ In order to create Developer keys, make sure you are using an **admin keys** (On
 
 Create a developer keys in a specific space by issuing the commands below.
 
-- First, some **admin** keys
+- First, use the **admin** keys
 
     **use keys** AdminKeys
 
