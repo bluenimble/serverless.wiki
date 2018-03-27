@@ -56,15 +56,15 @@ Create an admin keys in a specific space by issuing the commands below.
 
 - First, use **root** keys
 
-    use keys root
+    **use keys** root
 
 - Define a **json object (oKeys)** to hold our **keys info** such as the role and the expiryDate
 
-    json create oKeys { space: playground, role: admin, expiryDate: '2018-12-31' } 
+    **json create oKeys** { space: playground, role: admin, expiryDate: '2018-12-31' } 
 
 - Create the admin keys
 
-    create keys oKeys
+    **create keys** oKeys
 
 ### Developer and DevOps Keys
  
