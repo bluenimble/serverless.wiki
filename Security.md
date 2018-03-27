@@ -4,11 +4,11 @@
 There is only **one** per node (server) and it gets generated when the node starts for the first time. Once you install the server. 
 > __download these keys before securing the Management API__.
 
-Using the icli, type in
+Using the CLI, type in
 
     wget -u http://server-ip:8080/sys/mgm/instance/keys -v root && load keys root
 
-This command will download the root keys and load into the icli. Root keys are required to create, drop spaces and create ADMIN security keys.
+This command will download the root keys and load into the CLI. Root keys are required to create, drop spaces and create ADMIN security keys.
 
 [Learn more about Managing Spaces](https://github.com/bluenimble/serverless/wiki/Managing-Spaces)
 
