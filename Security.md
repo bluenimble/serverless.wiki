@@ -51,7 +51,9 @@ There is two types of keys:
 ### Administrator Keys
 
 This type of keys are attached to a space and have access to Administrative endpoints. Only an Admin keys owner can manage a space and create developer security keys. 
+
 In order to create Administrator keys, make sure you load the **root keys** and they are selected to be used. If you didn't load the root keys yet, do so by following the step in [Install Root Keys](#root-keys).
+
 Create an admin keys in a specific space by issuing the commands below.
 
 - First, use **root** keys
