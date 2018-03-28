@@ -6,7 +6,7 @@ There is only **one** per node (server) and it gets generated when the node star
 
 Using the CLI, type in
 
-    wget -u http://server-ip:8080/sys/mgm/instance/keys -v root && load keys root
+    http get http://server-ip:8080/sys/mgm/instance/keys >> root && load keys root
 
 This command will download the root keys and load into the CLI. Root keys are required to create, drop spaces and create ADMIN security keys.
 
