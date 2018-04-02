@@ -6,6 +6,7 @@ If you want to use a different concept/mechanism of tracing, create a new plugin
 
 ## Server Tracing
 You can enable, disable or change tracing implementations by editing the [instance.json](https://github.com/bluenimble/serverless/blob/master/server/bluenimble-server/src/main/resources/config/instance.json) config file located under **[BlueNimble Install Home]/config** 
+
     ````
         ...
         ...
@@ -19,6 +20,7 @@ You can enable, disable or change tracing implementations by editing the [instan
 
 ## Plugins Tracing
 You can enable, disable or change tracing implementations for a specific plugin by editing the **plugin.json** config file located under the plugin home directory **[BlueNimble Install Home]/plugins/ThePlugin/plugin.json** 
+
     ````
         ...
         ...
@@ -31,6 +33,7 @@ You can enable, disable or change tracing implementations for a specific plugin 
 
 ## Space Tracing
 You can enable, disable or change tracing implementations for a specific space by editing the **space.json** config file located under the space home directory **[BlueNimble Install Home]/spaces/TheSpace/space.json** 
+
     ````
         ...
         ...
@@ -40,7 +43,3 @@ You can enable, disable or change tracing implementations for a specific space b
         ...
         ...
     ````  
-
-
-
-
