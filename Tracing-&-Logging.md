@@ -1,7 +1,11 @@
 In BlueNimble, we call logging **tracing**. Tracing is managed by plugins and injected into the "Server", "Plugin", "Space" and "Api" components.
+
 The default tracing plugin is [Log4J Tracer](https://github.com/bluenimble/serverless/tree/master/plugins/bluenimble-plugin-tracing.log4j), It's configurable through the the [Log4J.xml Config File](https://github.com/bluenimble/serverless/blob/master/plugins/bluenimble-plugin-tracing.log4j/src/main/resources/log4j2.xml)
-Log4J supports many appenders such as elasticsearch, karfa, splunk and socket. You could add other appender when needed to enhance the plugin.
+Log4J supports many appenders such as elasticsearch, karfa, splunk and socket. 
+
+You could add other appender when needed to enhance the plugin.
 If you want to use a different concept/mechanism of tracing, create a new plugin and implement the Tracer interface.
+
 > The default tracing plugin uses the Console plugin, make sure you disable this appender in production environments.
 
 ## Server Tracing
@@ -41,7 +45,7 @@ You can enable, disable or change tracing implementations for a specific space b
     ...
 
 ## Api Tracing
-You can enable, disable or change tracing implementations for a specific space by editing the **space.json** config file located under the space home directory **[BlueNimble Install Home]/spaces/TheSpace/space.json** 
+You can enable, disable or change tracing implementations for your api in the **api.json** or **api.yaml** descriptor file. 
 
     ...
     ...
