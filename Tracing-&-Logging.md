@@ -44,7 +44,7 @@ You can enable, disable or change tracing implementations for a specific space b
     ...
     ...
 
-## Api Tracing
+## Api and Functions Tracing
 You can enable, disable or change tracing implementations for your api in the **api.json** or **api.yaml** descriptor file. 
 
     ...
@@ -54,3 +54,14 @@ You can enable, disable or change tracing implementations for your api in the **
     }
     ...
     ...
+
+In order to log from functions, access the tarcer instance attached to the api.
+
+For javascript developers, 
+
+    api.tracer.info ('A Message');
+
+For java, scala, ... developers, 
+
+    api.tracer ().info ('A Message');
+
